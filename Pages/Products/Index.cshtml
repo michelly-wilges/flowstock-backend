@@ -1,0 +1,27 @@
+@page
+@model FlowStock_Backend.Pages.Products.IndexModel
+
+<h2>Products</h2>
+
+<table border="1">
+
+    <tr>
+        <th>Name</th>
+        <th>Barcode</th>
+        <th>Price</th>
+        <th>Quantity</th>
+    </tr>
+
+    @foreach (var item in Model.Products)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Barcode</td>
+            <td>@item.Price</td>
+            <td>@item.Quantity</td>
+        </tr>
+    }
+
+</table>
+
+<a href="/Products/Create">Add New Product</a>

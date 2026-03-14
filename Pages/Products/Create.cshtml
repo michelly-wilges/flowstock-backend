@@ -1,0 +1,30 @@
+@page
+@model FlowStock_Backend.Pages.Products.CreateModel
+
+<h2>Create Product</h2>
+
+<form method="post">
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Product.Name" />
+    </div>
+
+    <div>
+        <label>Barcode</label>
+        <input asp-for="Product.Barcode" />
+    </div>
+
+    <div>
+        <label>Price</label>
+        <input asp-for="Product.Price" />
+    </div>
+
+    <div>
+        <label>Quantity</label>
+        <input asp-for="Product.Quantity" />
+    </div>
+
+    <button type="submit">Save</button>
+
+</form>
