@@ -126,3 +126,6 @@
 /Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/obj/Debug/net8.0/FlowStock-Backend.genruntimeconfig.cache
 /Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/obj/Debug/net8.0/ref/FlowStock-Backend.dll
 /Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/obj/Debug/net8.0/FlowStock-Backend.sourcelink.json
+C:\Users\miche\OneDrive\Documentos\GitHub\flowstock-backend\obj\Debug\net8.0\FlowStock-Backend.dll
+C:\Users\miche\OneDrive\Documentos\GitHub\flowstock-backend\obj\Debug\net8.0\refint\FlowStock-Backend.dll
+C:\Users\miche\OneDrive\Documentos\GitHub\flowstock-backend\obj\Debug\net8.0\FlowStock-Backend.pdb

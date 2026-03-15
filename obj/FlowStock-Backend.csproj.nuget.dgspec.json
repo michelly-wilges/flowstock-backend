@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/FlowStock-Backend.csproj": {}
+    "C:\\Users\\miche\\OneDrive\\Documentos\\GitHub\\flowstock-backend\\FlowStock-Backend.csproj": {}
   },
   "projects": {
-    "/Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/FlowStock-Backend.csproj": {
+    "C:\\Users\\miche\\OneDrive\\Documentos\\GitHub\\flowstock-backend\\FlowStock-Backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/FlowStock-Backend.csproj",
+        "projectUniqueName": "C:\\Users\\miche\\OneDrive\\Documentos\\GitHub\\flowstock-backend\\FlowStock-Backend.csproj",
         "projectName": "FlowStock-Backend",
-        "projectPath": "/Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/FlowStock-Backend.csproj",
-        "packagesPath": "/Users/fernandofogaca/.nuget/packages/",
-        "outputPath": "/Users/fernandofogaca/RiderProjects/FlowStock-Backend/FlowStock-Backend/obj/",
+        "projectPath": "C:\\Users\\miche\\OneDrive\\Documentos\\GitHub\\flowstock-backend\\FlowStock-Backend.csproj",
+        "packagesPath": "C:\\Users\\miche\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\miche\\OneDrive\\Documentos\\GitHub\\flowstock-backend\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/Users/fernandofogaca/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\miche\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -37,12 +43,17 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.102.2, )"
+            },
             "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
               "version": "[8.0.0, )"
@@ -52,6 +63,14 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[8.0.0, )"
+            },
+            "itext7": {
+              "target": "Package",
+              "version": "[8.0.4, )"
+            },
+            "itext7.bouncy-castle-adapter": {
+              "target": "Package",
+              "version": "[8.0.4, )"
             }
           },
           "imports": [
@@ -73,7 +92,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
