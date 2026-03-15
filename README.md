@@ -70,6 +70,7 @@ The system currently allows:
 - Viewing a list of products
 - Registering stock movements
 - Automatically updating product quantity
+- Displaying a visual warning when stock levels are low
 - Storing information in a SQLite database
 
 When a stock movement is registered, the system updates the product quantity automatically:
@@ -78,6 +79,10 @@ When a stock movement is registered, the system updates the product quantity aut
 - **OUT** decreases the product quantity
 
 This keeps the stock information updated.
+
+The system also displays a visual alert when a product reaches a low stock level.  
+When the quantity of a product is equal to or lower than 5 units, the system highlights the row in red and displays a warning message.  
+This allows the user to quickly identify products that need restocking.
 
 ---
 
@@ -98,7 +103,7 @@ Development of the class diagram representing the system entities.
 Addition of the Lot entity to support lot control and expiration information.
 
 **TP05 – Implementation**  
-Implementation of the backend system using ASP.NET Core and Entity Framework Core.
+Implementation of the backend system using ASP.NET Core Razor Pages and Entity Framework Core, including product management, stock movement registration, automatic stock updates and a visual low-stock alert.
 
 ---
 
@@ -130,6 +135,8 @@ Michelly Vieira Guimarães Wilges
 
 Course: Backend Development  
 Professor: Orlando Fonseca Guilarte
+
+---
 
 # FlowStock – Sistema de Gestão de Estoque
 
@@ -202,6 +209,7 @@ O sistema atualmente permite:
 - Visualizar a lista de produtos cadastrados
 - Registrar movimentações de estoque
 - Atualizar automaticamente a quantidade de produtos
+- Exibir alerta visual quando o estoque estiver baixo
 - Armazenar informações em um banco de dados SQLite
 
 Quando uma movimentação de estoque é registrada, o sistema atualiza automaticamente a quantidade do produto:
@@ -210,6 +218,10 @@ Quando uma movimentação de estoque é registrada, o sistema atualiza automatic
 - **OUT** diminui a quantidade
 
 Dessa forma o sistema mantém o controle de estoque atualizado.
+
+Além disso, o sistema exibe um alerta visual quando um produto atinge um nível baixo de estoque.  
+Quando a quantidade de um produto é igual ou menor que 5 unidades, a linha do produto é destacada em vermelho e uma mensagem de aviso é exibida.  
+Isso facilita a identificação de produtos que precisam ser reabastecidos.
 
 ---
 
@@ -230,7 +242,7 @@ Criação do diagrama de classes representando as entidades do sistema.
 Inclusão da entidade Lot para permitir controle de lote e validade.
 
 **TP05 – Implementação**  
-Implementação do sistema utilizando ASP.NET Core e Entity Framework Core.
+Implementação do sistema utilizando ASP.NET Core Razor Pages e Entity Framework Core, incluindo cadastro de produtos, movimentações de estoque, atualização automática de quantidades e alerta visual de estoque baixo.
 
 ---
 
@@ -242,6 +254,3 @@ Michelly Vieira Guimarães Wilges
 
 Disciplina: Desenvolvimento Back-End  
 Professor: Orlando Fonseca Guilarte
-
-
-
