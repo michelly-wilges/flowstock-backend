@@ -10,6 +10,7 @@
         <th>Barcode</th>
         <th>Price</th>
         <th>Quantity</th>
+        <th>Alert</th>
     </tr>
 
     @foreach (var item in Model.Products)
@@ -19,6 +20,18 @@
             <td>@item.Barcode</td>
             <td>@item.Price</td>
             <td>@item.Quantity</td>
+
+            <td>
+                @if (item.Quantity < 5)
+                {
+                    <span style="color:red;">Low Stock (@item.Quantity left)</span>
+                }
+                else
+                {
+                    <span>OK</span>
+                }
+            </td>
+
         </tr>
     }
 

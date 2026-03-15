@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlowStock-Backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b569a8d8d8ad5daa6b2f30d7edd1e1440113579")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlowStock-Backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlowStock-Backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
